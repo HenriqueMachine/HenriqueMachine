@@ -1,66 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="266" viewBox="0 0 560 266" role="img" aria-label="Métricas de engenharia do FoodBot, atualizadas em 2026-11-28">
 <style>.t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace}</style>
-<rect width="560" height="266" fill="#f0ece2"/>
-<rect x="0" y="0" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="7" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="14" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="21" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="28" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="35" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="42" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="49" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="56" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="63" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="70" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="77" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="84" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="91" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="98" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="105" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="112" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="119" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="126" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="133" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="140" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="147" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="154" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="161" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="168" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="175" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="182" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="189" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="196" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="203" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="210" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="217" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="224" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="231" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="238" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="245" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="252" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="0" y="259" width="560" height="1" fill="#121214" opacity=".035"/>
-<rect x="8" y="8" width="544" height="250" fill="none" stroke="#121214" stroke-width="2"/>
-<rect x="8" y="8" width="544" height="26" fill="#121214"/>
-<text x="20" y="26" class="t" font-size="12" fill="#f0ece2">■ ■ ■   $ cat engenharia.log · 2026-W48</text>
-<text x="24" y="66" class="t" font-size="13" fill="#121214">commits desde mar/26</text>
-<text x="360" y="66" class="t" font-size="20" font-weight="700" fill="#121214" text-anchor="end">6.860</text>
-<text x="372" y="66" class="t" font-size="11" fill="#e0457b">+639 na semana</text>
-<line x1="24" y1="78" x2="536" y2="78" stroke="#121214" stroke-width="1" stroke-dasharray="2 4" opacity=".35"/>
-<text x="24" y="100" class="t" font-size="13" fill="#121214">PRs mesclados</text>
-<text x="360" y="100" class="t" font-size="20" font-weight="700" fill="#121214" text-anchor="end">2.437</text>
-<text x="372" y="100" class="t" font-size="11" fill="#e0457b">+326 na semana</text>
-<line x1="24" y1="112" x2="536" y2="112" stroke="#121214" stroke-width="1" stroke-dasharray="2 4" opacity=".35"/>
-<text x="24" y="134" class="t" font-size="13" fill="#121214">arquivos de teste</text>
-<text x="360" y="134" class="t" font-size="20" font-weight="700" fill="#121214" text-anchor="end">2.007</text>
-<text x="372" y="134" class="t" font-size="11" fill="#e0457b">kotlin · dart · bats</text>
-<line x1="24" y1="146" x2="536" y2="146" stroke="#121214" stroke-width="1" stroke-dasharray="2 4" opacity=".35"/>
-<text x="24" y="168" class="t" font-size="13" fill="#121214">migrações de banco</text>
-<text x="360" y="168" class="t" font-size="20" font-weight="700" fill="#121214" text-anchor="end">213</text>
-<text x="372" y="168" class="t" font-size="11" fill="#e0457b">flyway, só para frente</text>
-<line x1="24" y1="180" x2="536" y2="180" stroke="#121214" stroke-width="1" stroke-dasharray="2 4" opacity=".35"/>
-<text x="24" y="202" class="t" font-size="13" fill="#121214">arquivos de código</text>
-<text x="360" y="202" class="t" font-size="20" font-weight="700" fill="#121214" text-anchor="end">5.289</text>
-<text x="372" y="202" class="t" font-size="11" fill="#e0457b">3.420 kotlin · 1.869 dart</text>
-<line x1="24" y1="214" x2="536" y2="214" stroke="#121214" stroke-width="1" stroke-dasharray="2 4" opacity=".35"/>
-<text x="24" y="246" class="t" font-size="11" fill="#121214" opacity=".7">foodbot · código privado · atualizado em 2026-11-28 por uma rotina local</text>
+<rect width="560" height="266" fill="#08090b"/>
+<rect x="8" y="8" width="544" height="250" fill="none" stroke="#1d2023" stroke-width="1.5"/>
+<rect x="8" y="8" width="544" height="26" fill="#111417"/>
+<text x="20" y="26" class="t" font-size="12" fill="#9a978f"><tspan fill="#e8743b">●</tspan>  $ cat engenharia.log · 2026-W48</text>
+<text x="24" y="66" class="t" font-size="13" fill="#e9e6df">commits desde mar/26</text>
+<text x="360" y="66" class="t" font-size="20" font-weight="700" fill="#e9e6df" text-anchor="end">6.860</text>
+<text x="372" y="66" class="t" font-size="11" fill="#1fbf8f">+639 na semana</text>
+<line x1="24" y1="78" x2="536" y2="78" stroke="#1d2023" stroke-width="1"/>
+<text x="24" y="100" class="t" font-size="13" fill="#e9e6df">PRs mesclados</text>
+<text x="360" y="100" class="t" font-size="20" font-weight="700" fill="#e9e6df" text-anchor="end">2.437</text>
+<text x="372" y="100" class="t" font-size="11" fill="#1fbf8f">+326 na semana</text>
+<line x1="24" y1="112" x2="536" y2="112" stroke="#1d2023" stroke-width="1"/>
+<text x="24" y="134" class="t" font-size="13" fill="#e9e6df">arquivos de teste</text>
+<text x="360" y="134" class="t" font-size="20" font-weight="700" fill="#e9e6df" text-anchor="end">2.007</text>
+<text x="372" y="134" class="t" font-size="11" fill="#1fbf8f">kotlin · dart · bats</text>
+<line x1="24" y1="146" x2="536" y2="146" stroke="#1d2023" stroke-width="1"/>
+<text x="24" y="168" class="t" font-size="13" fill="#e9e6df">migrações de banco</text>
+<text x="360" y="168" class="t" font-size="20" font-weight="700" fill="#e9e6df" text-anchor="end">213</text>
+<text x="372" y="168" class="t" font-size="11" fill="#1fbf8f">flyway, só para frente</text>
+<line x1="24" y1="180" x2="536" y2="180" stroke="#1d2023" stroke-width="1"/>
+<text x="24" y="202" class="t" font-size="13" fill="#e9e6df">arquivos de código</text>
+<text x="360" y="202" class="t" font-size="20" font-weight="700" fill="#e9e6df" text-anchor="end">5.289</text>
+<text x="372" y="202" class="t" font-size="11" fill="#1fbf8f">3.420 kotlin · 1.869 dart</text>
+<line x1="24" y1="214" x2="536" y2="214" stroke="#1d2023" stroke-width="1"/>
+<text x="24" y="246" class="t" font-size="11" fill="#e9e6df" opacity=".7">foodbot · código privado · atualizado em 2026-11-28 por uma rotina local</text>
 </svg>

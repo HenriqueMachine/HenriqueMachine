@@ -2,7 +2,7 @@
   <img src="assets/retrato.svg" alt="Retrato em ASCII de Henrique Menezes, digitado num terminal: um programador de óculos e jaqueta jeans atrás de um notebook" width="520">
 </p>
 
-<p align="center"><b>Henrique Menezes</b> · programador · São Paulo<br>
+<p align="center"><img src="assets/polvo-placa.svg" alt="O polvo, a marca de Henrique Menezes" width="44" align="middle">&nbsp; <b>Henrique Menezes</b> · programador · São Paulo<br>
 <sub>EN · I ship production software with a crew of AI agents. The human owns the direction, the product and the quality; the agent implements.</sub></p>
 
 <br>
@@ -41,4 +41,13 @@ A atenção humana fica no começo e no fim. O meio é do harness.
 
 <br>
 
-<p align="center"><a href="https://henriquemachine.github.io"><b>→ a carta inteira, em henriquemachine.github.io</b></a></p>
+### `$ ./case`
+
+O case inteiro é um terminal, guiado pelo polvo (o agente), em **[henriquemachine.github.io](https://henriquemachine.github.io)**:
+
+- **Linha de comando de verdade:** `ls`, `cat`, `/help` e `/agente <pergunta>`, que responde só com o que está no case.
+- **O fluxo dos agentes em 3D:** uma maquete para girar, com um card que atravessa as 9 paradas e grava tudo no cofre.
+- **A busca, salto por salto:** como o time acha uma resposta sem ler o cofre inteiro (RAG sem vetor, BM25 e um grafo de código).
+- **`/lancar`:** um jogo. Você é o polvo, leva o módulo de cada mão do time até a plataforma, monta o foguete e segura a ignição. Ninguém pula etapa.
+
+<p align="center"><a href="https://henriquemachine.github.io"><b>→ abrir o terminal, em henriquemachine.github.io</b></a></p>
