@@ -2,18 +2,18 @@
   <img src="assets/retrato.svg" alt="Retrato em ASCII de Henrique Menezes, digitado num terminal: um programador de óculos e jaqueta jeans atrás de um notebook" width="520">
 </p>
 
-<p align="center"><img src="assets/polvo-placa.svg" alt="O polvo, a marca de Henrique Menezes" width="44" align="middle">&nbsp; <b>Henrique Menezes</b> · programador · São Paulo<br>
+<p align="center"><img src="assets/polvo-placa.svg" alt="O polvo, a marca de Henrique Menezes" width="44" align="middle">&nbsp; <b>Henrique Menezes</b> · founder · Applied AI Engineer · São Paulo<br>
 <sub>EN · I ship production software with a crew of AI agents. The human owns the direction, the product and the quality; the agent implements.</sub></p>
 
 <br>
 
-### `$ cat engenharia.log`
+### `$ cat numeros.log`
 
 <p align="center">
   <img src="assets/metrics-card.svg" alt="Métricas de engenharia do FoodBot: commits, PRs mesclados, arquivos de teste, migrações e arquivos de código, atualizadas toda semana" width="560">
 </p>
 
-<sub>Volume de engenharia do FoodBot, um SaaS para restaurantes de delivery em produção. O código é privado; os números são reais e uma rotina local os atualiza toda segunda.</sub>
+<sub>Um humano e um time de agentes no FoodBot, um SaaS para restaurantes de delivery em produção: releases, mudanças por semana e a rede de testes. O código é privado; os números são reais e uma rotina local os atualiza toda segunda.</sub>
 
 <br>
 
